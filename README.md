@@ -14,6 +14,8 @@ The Raspberry Pi Maintenance Utility (hereafter referred to as "the utility") is
 
 The utility asks before rebooting a Raspberry Pi, and never stores usernames or passwords.
 
+The utility checks GitHub for a newer version at most every 12 hours. It sends nothing about the computer or the Raspberry Pis, and never installs an update by itself.
+
 ## Which File to Download
 
 | Computer | File | Instructions |
@@ -34,7 +36,7 @@ GitHub replaces the spaces and parentheses in file names with periods. The instr
 
 ## Support
 
-The utility is a finished personal project, shared as-is and without any warranty. No support or updates are planned.
+The utility is a finished personal project, shared as-is and without any warranty. No support is offered, and future updates are not guaranteed.
 
 ## Credits
 
